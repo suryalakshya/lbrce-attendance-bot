@@ -1,5 +1,18 @@
 {
-  "subjects": [],
-  "overall_percentage": "",
-  "timestamp": "30/11/2026 10:07"
+  "subjects": [
+    {
+      "subject": "Internship & Project Work",
+      "held": 6,
+      "present": 0,
+      "percentage": ""
+    },
+    {
+      "subject": "Technical Training",
+      "held": 3,
+      "present": 0,
+      "percentage": ""
+    }
+  ],
+  "overall_percentage": "0 %",
+  "timestamp": "30/11/2026 23:30"
 }
