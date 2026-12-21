@@ -2,17 +2,17 @@
   "subjects": [
     {
       "subject": "Internship & Project Work",
-      "held": 72,
-      "present": 54,
-      "percentage": "75.0%"
+      "held": 75,
+      "present": 57,
+      "percentage": "76.0%"
     },
     {
       "subject": "Technical Training",
-      "held": 18,
-      "present": 9,
-      "percentage": "50.0%"
+      "held": 21,
+      "present": 12,
+      "percentage": "57.1%"
     }
   ],
-  "overall_percentage": "70 %",
-  "timestamp": "21/12/2026 07:32"
+  "overall_percentage": "71.88 %",
+  "timestamp": "21/12/2026 19:53"
 }
